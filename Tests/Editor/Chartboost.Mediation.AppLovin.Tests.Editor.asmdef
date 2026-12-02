@@ -1,6 +1,6 @@
 {
     "name": "Chartboost.Mediation.AppLovin.Tests.Editor",
-    "rootNamespace": "Chartboost.Tests.Editor",
+    "rootNamespace": "Chartboost.Mediation.AppLovin.Tests.Editor",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
